@@ -1,0 +1,73 @@
+# Sitio Hugo de los apuntes de Extracción, transformación y carga de datos desde fuentes múltiples (5104) · Curso de especialización
+# En GitHub Pages la Action sobrescribe baseURL con la URL real del sitio.
+baseURL = "https://lorenalresusta.github.io/ETL-Datos/"
+locale = "es-es"
+title = "Extracción, transformación y carga de datos · Curso de especialización"
+theme = "hugo-book"
+copyright = "Apuntes del módulo 5104 Extracción, transformación y carga de datos desde fuentes múltiples · Curso 2026/27"
+
+defaultContentLanguage = "es"
+
+[languages]
+  [languages.es]
+    label = "Castellano"
+    weight = 1
+    contentDir = "content.es"
+
+[params]
+  BookSection = '/'
+  BookToC = true
+  BookSearch = true
+  BookTheme = 'auto'
+  BookComments = false
+  BookPortableLinks = 'warning'
+  BookDateFormat = '02/01/2006'
+
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = true
+  [markup.highlight]
+    style = "github"
+    noClasses = true
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 3
+
+[menu]
+  [[menu.after]]
+    name = "Documentación de PostgreSQL"
+    url = "https://www.postgresql.org/docs/current/"
+    weight = 10
+  [[menu.after]]
+    name = "pandas · Guía de usuario"
+    url = "https://pandas.pydata.org/docs/user_guide/index.html"
+    weight = 20
+  [[menu.after]]
+    name = "MongoDB · Manual"
+    url = "https://www.mongodb.com/docs/manual/"
+    weight = 30
+  [[menu.after]]
+    name = "Apache Spark · PySpark"
+    url = "https://spark.apache.org/docs/latest/api/python/"
+    weight = 40
+  [[menu.after]]
+    name = "Wikidata · Servicio de consultas SPARQL"
+    url = "https://query.wikidata.org/"
+    weight = 50
+
+# Versiones en texto plano para leer sin HTML: llms.txt (mapa del sitio) e index.txt en cada página
+[outputFormats.llms]
+  mediaType = "text/plain"
+  baseName = "llms"
+  isPlainText = true
+  notAlternative = true
+[outputFormats.texto]
+  mediaType = "text/plain"
+  baseName = "index"
+  isPlainText = true
+  notAlternative = true
+
+[outputs]
+  home = ["html", "rss", "llms", "texto"]
+  section = ["html", "rss", "texto"]
+  page = ["html", "texto"]

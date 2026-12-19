@@ -1,0 +1,33 @@
+# Servicios del módulo de Extracción, transformación y carga (BiciTuria)
+# Arranque:  docker compose up -d      Parada: docker compose down   (añade -v para borrar los datos)
+# Las contraseñas se leen del fichero .env (copia .env.ejemplo y cámbialas).
+services:
+  postgres:                      # base de datos operacional (OLTP) y almacén (OLAP)
+    image: postgres:17
+    environment:
+      POSTGRES_USER: ${PG_USER:-bicituria}
+      POSTGRES_PASSWORD: ${PG_PASSWORD:?define PG_PASSWORD en .env}
+      POSTGRES_DB: bicituria
+    ports: ["127.0.0.1:5432:5432"]
+    volumes: [pgdata:/var/lib/postgresql/data, ./datos:/datos:ro]
+  mongo:                         # avisos y lecturas de sensores (documentos)
+    image: mongo:8
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: ${MONGO_USER:-admin}
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_PASSWORD:?define MONGO_PASSWORD en .env}
+    ports: ["127.0.0.1:27017:27017"]
+    volumes: [mongodata:/data/db]
+  redis:                         # clave-valor: estado en tiempo real de las estaciones
+    image: redis:8
+    command: ["redis-server", "--requirepass", "${REDIS_PASSWORD:?define REDIS_PASSWORD en .env}"]
+    ports: ["127.0.0.1:6379:6379"]
+  mosquitto:                     # intermediario MQTT para los sensores (UD06)
+    image: eclipse-mosquitto:2
+    ports: ["127.0.0.1:1883:1883"]
+    volumes: [./mosquitto.conf:/mosquitto/config/mosquitto.conf:ro]
+  adminer:                       # interfaz web para mirar PostgreSQL: http://localhost:8080
+    image: adminer
+    ports: ["127.0.0.1:8080:8080"]
+volumes:
+  pgdata:
+  mongodata:

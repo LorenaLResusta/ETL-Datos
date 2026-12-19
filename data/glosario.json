@@ -1,0 +1,257 @@
+{
+ "etl": {
+  "t": "ETL",
+  "d": "Extract, Transform, Load: proceso que extrae datos de una o varias fuentes, los transforma (limpia, convierte, combina, agrega) y los carga en un destino, normalmente un almacén de datos.",
+  "s": "1.1"
+ },
+ "elt": {
+  "t": "ELT",
+  "d": "Variante de ETL en la que los datos se cargan primero en bruto en el destino y se transforman después dentro de él, aprovechando la potencia de la base de datos o del almacén en la nube.",
+  "s": "1.1"
+ },
+ "estructurado": {
+  "t": "Dato estructurado",
+  "d": "Dato con un esquema fijo y conocido, organizado en filas y columnas, como una tabla de una base de datos relacional.",
+  "s": "1.3"
+ },
+ "semiestructurado": {
+  "t": "Dato semiestructurado",
+  "d": "Dato que tiene etiquetas o claves que lo organizan pero sin un esquema rígido: XML, JSON, correos electrónicos.",
+  "s": "1.3"
+ },
+ "no_estructurado": {
+  "t": "Dato no estructurado",
+  "d": "Dato sin organización interna predefinida: texto libre, imágenes, audio o vídeo.",
+  "s": "1.3"
+ },
+ "nosql": {
+  "t": "NoSQL",
+  "d": "Familia de bases de datos que no usan el modelo relacional de tablas: documentos, clave-valor, columnas anchas o grafos. Suelen priorizar la flexibilidad y la escalabilidad horizontal.",
+  "s": "1.4"
+ },
+ "api": {
+  "t": "API",
+  "d": "Interfaz de programación: conjunto de operaciones que un sistema ofrece a otros programas. Una API REST se usa con peticiones HTTP y suele devolver JSON.",
+  "s": "1.3"
+ },
+ "streaming": {
+  "t": "Streaming de datos",
+  "d": "Flujo continuo de datos que llegan uno a uno o en pequeños lotes según se producen, en lugar de procesarse todos juntos cada cierto tiempo.",
+  "s": "1.3"
+ },
+ "scada": {
+  "t": "SCADA",
+  "d": "Supervisión, Control y Adquisición de Datos: sistema industrial que recoge datos de sensores y autómatas de una instalación, los muestra a operadores y permite controlarla.",
+  "s": "1.7"
+ },
+ "iot": {
+  "t": "IoT",
+  "d": "Internet de las cosas: red de dispositivos físicos con sensores y conexión (anclajes, contadores, termostatos) que envían datos y reciben órdenes.",
+  "s": "1.7"
+ },
+ "smp": {
+  "t": "SMP",
+  "d": "Multiprocesamiento simétrico: varios procesadores que comparten la misma memoria y discos dentro de un único servidor.",
+  "s": "1.8"
+ },
+ "mpp": {
+  "t": "MPP",
+  "d": "Procesamiento masivamente paralelo: muchos nodos, cada uno con su CPU, memoria y disco, que trabajan a la vez sobre partes distintas de los datos sin compartir nada.",
+  "s": "1.8"
+ },
+ "linked_data": {
+  "t": "Datos enlazados",
+  "d": "Forma de publicar datos en la web en la que cada cosa tiene un identificador URI y se enlaza con otras, de modo que los datos de distintas fuentes se pueden combinar.",
+  "s": "1.6"
+ },
+ "conector": {
+  "t": "Conector (controlador)",
+  "d": "Biblioteca que permite a un programa comunicarse con un sistema gestor concreto: psycopg para PostgreSQL, pymongo para MongoDB, JDBC u ODBC en general.",
+  "s": "1.3"
+ },
+ "join": {
+  "t": "JOIN",
+  "d": "Operación de SQL que combina filas de dos tablas según una condición, normalmente la igualdad entre una clave ajena y una clave primaria.",
+  "s": "2.5"
+ },
+ "parametrizada": {
+  "t": "Consulta parametrizada",
+  "d": "Consulta en la que los valores se pasan aparte del texto SQL, con marcadores como %s. Evita la inyección de SQL y permite reutilizar el plan de ejecución.",
+  "s": "2.3"
+ },
+ "ventana": {
+  "t": "Función de ventana",
+  "d": "Función de SQL que calcula un valor para cada fila a partir de un conjunto de filas relacionadas (su ventana), sin agruparlas: medias móviles, rankings, acumulados.",
+  "s": "2.5"
+ },
+ "incremental": {
+  "t": "Extracción incremental",
+  "d": "Extracción que solo recoge los datos nuevos o modificados desde la última ejecución, usando una marca de agua como la fecha de modificación o el último identificador.",
+  "s": "2.7"
+ },
+ "dataframe": {
+  "t": "DataFrame",
+  "d": "Estructura de datos en forma de tabla, con columnas con nombre y tipo, que usan pandas, Polars o Spark para transformar datos en memoria.",
+  "s": "2.6"
+ },
+ "ddl": {
+  "t": "DDL",
+  "d": "Lenguaje de definición de datos: sentencias SQL que crean, modifican o borran estructuras (CREATE, ALTER, DROP).",
+  "s": "3.1"
+ },
+ "dml": {
+  "t": "DML",
+  "d": "Lenguaje de manipulación de datos: sentencias SQL que insertan, modifican o borran filas (INSERT, UPDATE, DELETE, MERGE).",
+  "s": "3.1"
+ },
+ "dcl": {
+  "t": "DCL",
+  "d": "Lenguaje de control de datos: sentencias SQL que conceden o retiran permisos (GRANT, REVOKE).",
+  "s": "3.1"
+ },
+ "oltp": {
+  "t": "OLTP",
+  "d": "Procesamiento de transacciones en línea: bases de datos para el día a día de una aplicación, con muchas operaciones pequeñas de lectura y escritura. El BOE lo escribe OLAT.",
+  "s": "3.3"
+ },
+ "olap": {
+  "t": "OLAP",
+  "d": "Procesamiento analítico en línea: bases de datos diseñadas para consultas de análisis que recorren y agregan muchos datos, como un almacén de datos.",
+  "s": "3.3"
+ },
+ "estrella": {
+  "t": "Esquema en estrella",
+  "d": "Modelo de un almacén de datos con una tabla central de hechos (medidas) rodeada de tablas de dimensiones (contexto: fecha, estación, persona).",
+  "s": "3.4"
+ },
+ "hecho": {
+  "t": "Tabla de hechos",
+  "d": "En un almacén de datos, tabla que guarda los sucesos medibles (cada viaje, con sus minutos y kilómetros) y las claves de sus dimensiones.",
+  "s": "3.4"
+ },
+ "dimension": {
+  "t": "Dimensión",
+  "d": "En un almacén de datos, tabla con el contexto de los hechos (cuándo, dónde, quién) que se usa para filtrar y agrupar.",
+  "s": "3.4"
+ },
+ "upsert": {
+  "t": "Upsert",
+  "d": "Operación que inserta una fila si no existe y la actualiza si ya existe. En PostgreSQL se escribe INSERT … ON CONFLICT DO UPDATE.",
+  "s": "3.2"
+ },
+ "rls": {
+  "t": "Seguridad a nivel de fila",
+  "d": "Mecanismo que limita qué filas de una tabla puede ver o modificar cada usuario según una política. En PostgreSQL, ROW LEVEL SECURITY.",
+  "s": "3.6"
+ },
+ "copy": {
+  "t": "COPY",
+  "d": "Orden de PostgreSQL para cargar o exportar datos en bloque desde o hacia un fichero o flujo. Es mucho más rápida que insertar fila a fila.",
+  "s": "3.7"
+ },
+ "documento": {
+  "t": "Documento",
+  "d": "En una base de datos documental, registro en formato JSON (BSON en MongoDB) con campos que pueden anidarse y variar de un documento a otro.",
+  "s": "4.2"
+ },
+ "agregacion_mongo": {
+  "t": "Canalización de agregación",
+  "d": "En MongoDB, secuencia de etapas ($match, $group, $project, $lookup…) por las que pasan los documentos para filtrarlos, transformarlos y resumirlos.",
+  "s": "4.4"
+ },
+ "bson": {
+  "t": "BSON",
+  "d": "Formato binario en el que MongoDB guarda los documentos. Es como JSON pero con más tipos: fechas, enteros de 64 bits, decimales, identificadores ObjectId.",
+  "s": "4.2"
+ },
+ "indice": {
+  "t": "Índice",
+  "d": "Estructura auxiliar que permite encontrar rápidamente los registros que cumplen una condición sin recorrer toda la tabla o colección.",
+  "s": "4.5"
+ },
+ "clave_valor": {
+  "t": "Base de datos clave-valor",
+  "d": "Base de datos NoSQL que guarda cada valor asociado a una clave única, como un diccionario gigante. Redis es la más conocida.",
+  "s": "4.8"
+ },
+ "codificacion": {
+  "t": "Codificación de caracteres",
+  "d": "Regla que traduce caracteres a bytes. UTF-8 es la estándar; un fichero leído con la codificación equivocada muestra «Ã±» donde había «ñ».",
+  "s": "1.5"
+ },
+ "xpath": {
+  "t": "XPath",
+  "d": "Lenguaje para seleccionar nodos de un documento XML con expresiones de ruta, como //estacion[@capacidad>20]/nombre.",
+  "s": "5.4"
+ },
+ "jsonl": {
+  "t": "JSON Lines",
+  "d": "Formato con un objeto JSON completo en cada línea. Permite leer y escribir registro a registro sin cargar el fichero entero.",
+  "s": "5.5"
+ },
+ "parquet": {
+  "t": "Parquet",
+  "d": "Formato de fichero binario por columnas, comprimido y con esquema, muy usado en big data: ocupa poco y se lee mucho más rápido que CSV.",
+  "s": "5.6"
+ },
+ "objetos": {
+  "t": "Almacenamiento de objetos",
+  "d": "Servicio que guarda ficheros como objetos con una clave dentro de un contenedor (bucket), accesibles por HTTP. Amazon S3 y su equivalente libre MinIO.",
+  "s": "5.1"
+ },
+ "rdf": {
+  "t": "RDF",
+  "d": "Resource Description Framework: modelo de la web semántica que describe datos como tripletas sujeto-predicado-objeto identificadas con URI.",
+  "s": "6.2"
+ },
+ "ontologia": {
+  "t": "Ontología",
+  "d": "Descripción formal de los conceptos de un dominio, sus propiedades y relaciones. OWL es el lenguaje estándar para escribirlas en la web semántica.",
+  "s": "6.3"
+ },
+ "sparql": {
+  "t": "SPARQL",
+  "d": "Lenguaje de consulta para datos RDF, el equivalente de SQL para la web semántica.",
+  "s": "6.4"
+ },
+ "opcua": {
+  "t": "OPC UA",
+  "d": "Estándar abierto de comunicación industrial que permite leer y escribir variables de autómatas y sistemas SCADA de forma segura e independiente del fabricante.",
+  "s": "6.7"
+ },
+ "mqtt": {
+  "t": "MQTT",
+  "d": "Protocolo ligero de mensajería publicación/suscripción muy usado en IoT: los dispositivos publican en temas y un intermediario (broker) reparte los mensajes.",
+  "s": "6.8"
+ },
+ "edge": {
+  "t": "Procesamiento en el borde",
+  "d": "Procesar los datos cerca de donde se generan (en el propio sensor, en una pasarela o en el nodo que los guarda) en vez de enviarlos todos a un sistema central.",
+  "s": "6.8"
+ },
+ "particion": {
+  "t": "Particionado",
+  "d": "División de una tabla o un conjunto de datos en trozos según una columna (por ejemplo, el mes) para procesarlos en paralelo o leer solo los necesarios.",
+  "s": "7.3"
+ },
+ "spark": {
+  "t": "Apache Spark",
+  "d": "Motor de procesamiento distribuido que reparte el trabajo sobre DataFrames entre muchos núcleos o máquinas, en memoria.",
+  "s": "7.7"
+ },
+ "lazy": {
+  "t": "Evaluación perezosa",
+  "d": "Estrategia en la que las transformaciones no se ejecutan al escribirlas sino al pedir el resultado, lo que permite al motor optimizar el plan completo.",
+  "s": "7.6"
+ },
+ "orquestador": {
+  "t": "Orquestador de flujos",
+  "d": "Herramienta que programa, ordena y vigila las tareas de un flujo de datos, reintenta las que fallan y registra cada ejecución. Ejemplos: Apache Airflow, Dagster, Prefect.",
+  "s": "7.8"
+ },
+ "idempotente": {
+  "t": "Idempotente",
+  "d": "Operación que produce el mismo resultado si se ejecuta una o varias veces. Una carga ETL idempotente se puede relanzar tras un fallo sin duplicar datos.",
+  "s": "7.8"
+ }
+}

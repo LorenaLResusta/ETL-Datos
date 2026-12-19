@@ -1,0 +1,116 @@
+{
+ "paginas": {
+  "ud01-fuentes-de-datos/ud01-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "CSV no tuvo norma hasta 2005",
+    "texto": "El formato CSV se usaba desde los años 70, pero no tuvo una especificación pública hasta la RFC 4180, de octubre de 2005. Por eso todavía hoy hay CSV con punto y coma, con comas decimales o con comillas raras: cada programa lo interpretaba a su manera.",
+    "fuente": "IETF · RFC 4180",
+    "url": "https://www.rfc-editor.org/rfc/rfc4180"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Un gen rebautizado por culpa de Excel",
+    "texto": "En 2020 el comité que nombra los genes humanos cambió el nombre de 27 genes, como MARCH1 o SEPT1, porque Excel los convertía automáticamente en fechas al abrir los ficheros. Un estudio de 2016 había encontrado errores de este tipo en una de cada cinco publicaciones de genética con hojas de cálculo.",
+    "fuente": "The Verge · Scientists rename human genes",
+    "url": "https://www.theverge.com/2020/8/6/21355674/human-genes-rename-microsoft-excel-misreading-dates"
+   }
+  ],
+  "ud02-extraer-sql/ud02-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "SQL iba a llamarse SEQUEL",
+    "texto": "El lenguaje SQL nació en IBM a principios de los 70 con el nombre SEQUEL (Structured English Query Language). Tuvieron que acortarlo porque SEQUEL era una marca registrada de una empresa aeronáutica británica. Por eso mucha gente sigue pronunciándolo «sícuel».",
+    "fuente": "Wikipedia · SQL",
+    "url": "https://es.wikipedia.org/wiki/SQL"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Bobby Tables",
+    "texto": "La tira cómica xkcd número 327 muestra a una madre que llamó a su hijo «Robert'); DROP TABLE Students;--». El colegio borró su base de datos de alumnos al guardar el nombre sin parametrizar. Es la forma más famosa de explicar la inyección de SQL, y la web bobby-tables.com enseña a evitarla en cada lenguaje.",
+    "fuente": "xkcd · Exploits of a Mom",
+    "url": "https://xkcd.com/327/"
+   }
+  ],
+  "ud03-cargar-sql/ud03-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "El almacén de datos tiene padre y madre",
+    "texto": "Bill Inmon defendió en 1990 un almacén corporativo normalizado del que se alimentan los análisis; Ralph Kimball, en 1996, construir el almacén a base de esquemas en estrella por áreas de negocio. Treinta años después, las dos escuelas siguen inspirando el diseño de casi todos los almacenes de datos.",
+    "fuente": "Wikipedia · Almacén de datos",
+    "url": "https://es.wikipedia.org/wiki/Almac%C3%A9n_de_datos"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Una carga que publicó contraseñas",
+    "texto": "En 2019 se descubrió que Facebook había guardado durante años cientos de millones de contraseñas de sus usuarios en texto plano en registros internos accesibles a miles de empleados. Los permisos y lo que se carga en cada tabla importan tanto como la consulta.",
+    "fuente": "Krebs on Security · Facebook stored passwords in plain text",
+    "url": "https://krebsonsecurity.com/2019/03/facebook-stored-hundreds-of-millions-of-user-passwords-in-plain-text-for-years/"
+   }
+  ],
+  "ud04-nosql/ud04-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "El nombre NoSQL salió de una quedada",
+    "texto": "El término NoSQL se popularizó en 2009 como etiqueta para convocar en Twitter un encuentro en San Francisco sobre bases de datos distribuidas no relacionales. Hoy se interpreta como «Not only SQL», porque muchas bases NoSQL acabaron añadiendo lenguajes parecidos a SQL.",
+    "fuente": "Wikipedia · NoSQL",
+    "url": "https://es.wikipedia.org/wiki/NoSQL"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Miles de MongoDB secuestradas",
+    "texto": "En enero de 2017 atacantes borraron y pidieron rescate por los datos de decenas de miles de bases de datos MongoDB expuestas en internet sin contraseña, porque las versiones antiguas escuchaban en todas las interfaces sin autenticación por defecto. Activar la autenticación y no exponer el puerto 27017 lo habría evitado.",
+    "fuente": "BleepingComputer · MongoDB ransom attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/mongodb-apocalypse-is-here-as-ransom-attacks-hit-10-000-servers/"
+   }
+  ],
+  "ud05-ficheros/ud05-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "JSON se definió en una página",
+    "texto": "Douglas Crockford popularizó JSON a principios de los 2000 como subconjunto de la sintaxis de objetos de JavaScript. Toda su gramática cabe en la portada de json.org, y hoy está normalizado como ECMA-404 y RFC 8259.",
+    "fuente": "json.org · Introducción a JSON",
+    "url": "https://www.json.org/json-es.html"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "La hoja de cálculo que perdió 16 000 positivos",
+    "texto": "En octubre de 2020 Inglaterra dejó de comunicar casi 16 000 casos positivos de covid porque la agencia de salud pasaba los resultados de los laboratorios a una plantilla en el antiguo formato .xls, que admite como máximo 65 536 filas. Las filas que no cabían se perdieron sin aviso.",
+    "fuente": "BBC · Excel: Why using Microsoft's tool caused Covid-19 results to be lost",
+    "url": "https://www.bbc.com/news/technology-54423988"
+   }
+  ],
+  "ud06-semantica-iot/ud06-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "La web semántica tiene más de veinte años",
+    "texto": "Tim Berners-Lee, el creador de la web, publicó en 2001 con James Hendler y Ora Lassila el artículo «The Semantic Web» en Scientific American: una web en la que los datos tuvieran significado para las máquinas. Wikidata, con más de cien millones de elementos, es hoy uno de sus grandes logros.",
+    "fuente": "Wikipedia · Web semántica",
+    "url": "https://es.wikipedia.org/wiki/Web_sem%C3%A1ntica"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Un acuario por el que entraron a un casino",
+    "texto": "En 2017 unos atacantes accedieron a la red de un casino de Estados Unidos a través de un termómetro conectado del acuario del vestíbulo y extrajeron 10 GB de datos. Un sensor IoT mal aislado es una puerta de entrada a toda la red.",
+    "fuente": "Security Affairs · Casino hacked through a fish tank",
+    "url": "https://securityaffairs.com/71433/hacking/fish-tank-hack.html"
+   }
+  ],
+  "ud07-masivos-y-automatizacion/ud07-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "MapReduce nació para indexar la web",
+    "texto": "Google publicó en 2004 el artículo de MapReduce, el modelo con el que repartía el procesamiento de la web entre miles de máquinas baratas. Hadoop lo copió en código abierto y Spark, nacido en la Universidad de California en Berkeley en 2009, lo hizo hasta cien veces más rápido trabajando en memoria.",
+    "fuente": "Google Research · MapReduce",
+    "url": "https://research.google/pubs/mapreduce-simplified-data-processing-on-large-clusters/"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Un error de carga que hundió una bolsa",
+    "texto": "En 2012 la empresa Knight Capital perdió 440 millones de dólares en 45 minutos porque un despliegue dejó código antiguo activo en uno de sus ocho servidores. Sin una ejecución automatizada, repetible y vigilada de los procesos, un solo paso olvidado puede ser catastrófico.",
+    "fuente": "SEC · Knight Capital Americas LLC",
+    "url": "https://www.sec.gov/newsroom/press-releases/2013-222"
+   }
+  ]
+ }
+}

@@ -1,0 +1,914 @@
+{
+ "teoria": {
+  "1.1": {
+   "t": "Extraer, transformar y cargar",
+   "a": "1-extraer-transformar-y-cargar",
+   "p": "ud01-fuentes-de-datos/ud01-teoria",
+   "n": "1"
+  },
+  "1.2": {
+   "t": "Dónde están los datos",
+   "a": "2-dónde-están-los-datos",
+   "p": "ud01-fuentes-de-datos/ud01-teoria",
+   "n": "2"
+  },
+  "1.3": {
+   "t": "Clasificar las fuentes de datos",
+   "a": "3-clasificar-las-fuentes-de-datos",
+   "p": "ud01-fuentes-de-datos/ud01-teoria",
+   "n": "3"
+  },
+  "1.4": {
+   "t": "Bases de datos SQL y NoSQL",
+   "a": "4-bases-de-datos-sql-y-nosql",
+   "p": "ud01-fuentes-de-datos/ud01-teoria",
+   "n": "4"
+  },
+  "1.5": {
+   "t": "Formatos de texto para el intercambio",
+   "a": "5-formatos-de-texto-para-el-intercambio",
+   "p": "ud01-fuentes-de-datos/ud01-teoria",
+   "n": "5"
+  },
+  "1.6": {
+   "t": "Datos no estructurados y la web semántica",
+   "a": "6-datos-no-estructurados-y-la-web-semántica",
+   "p": "ud01-fuentes-de-datos/ud01-teoria",
+   "n": "6"
+  },
+  "1.7": {
+   "t": "Datos de sistemas SCADA e IoT",
+   "a": "7-datos-de-sistemas-scada-e-iot",
+   "p": "ud01-fuentes-de-datos/ud01-teoria",
+   "n": "7"
+  },
+  "1.8": {
+   "t": "Plataformas para datos masivos",
+   "a": "8-plataformas-para-datos-masivos",
+   "p": "ud01-fuentes-de-datos/ud01-teoria",
+   "n": "8"
+  },
+  "2.1": {
+   "t": "Conectores y pasarelas",
+   "a": "1-conectores-y-pasarelas",
+   "p": "ud02-extraer-sql/ud02-teoria",
+   "n": "1"
+  },
+  "2.2": {
+   "t": "Localizar los datos",
+   "a": "2-localizar-los-datos",
+   "p": "ud02-extraer-sql/ud02-teoria",
+   "n": "2"
+  },
+  "2.3": {
+   "t": "Tres maneras de extraer",
+   "a": "3-tres-maneras-de-extraer",
+   "p": "ud02-extraer-sql/ud02-teoria",
+   "n": "3"
+  },
+  "2.4": {
+   "t": "Filtrar y transformar en el origen",
+   "a": "4-filtrar-y-transformar-en-el-origen",
+   "p": "ud02-extraer-sql/ud02-teoria",
+   "n": "4"
+  },
+  "2.5": {
+   "t": "Operaciones complejas de transformación",
+   "a": "5-operaciones-complejas-de-transformación",
+   "p": "ud02-extraer-sql/ud02-teoria",
+   "n": "5"
+  },
+  "2.6": {
+   "t": "Transformaciones programáticas en el lenguaje huésped",
+   "a": "6-transformaciones-programáticas-en-el-lenguaje-huésped",
+   "p": "ud02-extraer-sql/ud02-teoria",
+   "n": "6"
+  },
+  "2.7": {
+   "t": "Extracciones incrementales",
+   "a": "7-extracciones-incrementales",
+   "p": "ud02-extraer-sql/ud02-teoria",
+   "n": "7"
+  },
+  "3.1": {
+   "t": "Crear las estructuras con DDL",
+   "a": "1-crear-las-estructuras-con-ddl",
+   "p": "ud03-cargar-sql/ud03-teoria",
+   "n": "1"
+  },
+  "3.2": {
+   "t": "Cargar, actualizar y borrar con DML",
+   "a": "2-cargar-actualizar-y-borrar-con-dml",
+   "p": "ud03-cargar-sql/ud03-teoria",
+   "n": "2"
+  },
+  "3.3": {
+   "t": "OLTP y OLAP",
+   "a": "3-oltp-y-olap",
+   "p": "ud03-cargar-sql/ud03-teoria",
+   "n": "3"
+  },
+  "3.4": {
+   "t": "El esquema en estrella",
+   "a": "4-el-esquema-en-estrella",
+   "p": "ud03-cargar-sql/ud03-teoria",
+   "n": "4"
+  },
+  "3.5": {
+   "t": "Consultar, transformar y cargar dentro de la base de datos",
+   "a": "5-consultar-transformar-y-cargar-dentro-de-la-base-de-datos",
+   "p": "ud03-cargar-sql/ud03-teoria",
+   "n": "5"
+  },
+  "3.6": {
+   "t": "Roles y permisos con DCL",
+   "a": "6-roles-y-permisos-con-dcl",
+   "p": "ud03-cargar-sql/ud03-teoria",
+   "n": "6"
+  },
+  "3.7": {
+   "t": "Carga masiva",
+   "a": "7-carga-masiva",
+   "p": "ud03-cargar-sql/ud03-teoria",
+   "n": "7"
+  },
+  "4.1": {
+   "t": "Qué base NoSQL para qué dato",
+   "a": "1-qué-base-nosql-para-qué-dato",
+   "p": "ud04-nosql/ud04-teoria",
+   "n": "1"
+  },
+  "4.2": {
+   "t": "Conectarse y localizar los datos",
+   "a": "2-conectarse-y-localizar-los-datos",
+   "p": "ud04-nosql/ud04-teoria",
+   "n": "2"
+  },
+  "4.3": {
+   "t": "Consultar documentos",
+   "a": "3-consultar-documentos",
+   "p": "ud04-nosql/ud04-teoria",
+   "n": "3"
+  },
+  "4.4": {
+   "t": "Transformar en el origen: la canalización de agregación",
+   "a": "4-transformar-en-el-origen-la-canalización-de-agregación",
+   "p": "ud04-nosql/ud04-teoria",
+   "n": "4"
+  },
+  "4.5": {
+   "t": "Definir estructuras",
+   "a": "5-definir-estructuras",
+   "p": "ud04-nosql/ud04-teoria",
+   "n": "5"
+  },
+  "4.6": {
+   "t": "Cargar, actualizar y borrar",
+   "a": "6-cargar-actualizar-y-borrar",
+   "p": "ud04-nosql/ud04-teoria",
+   "n": "6"
+  },
+  "4.7": {
+   "t": "Seguridad en bases NoSQL",
+   "a": "7-seguridad-en-bases-nosql",
+   "p": "ud04-nosql/ud04-teoria",
+   "n": "7"
+  },
+  "4.8": {
+   "t": "Redis: clave-valor en memoria",
+   "a": "8-redis-clave-valor-en-memoria",
+   "p": "ud04-nosql/ud04-teoria",
+   "n": "8"
+  },
+  "5.1": {
+   "t": "Localizar un fichero y saber qué contiene",
+   "a": "1-localizar-un-fichero-y-saber-qué-contiene",
+   "p": "ud05-ficheros/ud05-teoria",
+   "n": "1"
+  },
+  "5.2": {
+   "t": "CSV: el formato que parece fácil",
+   "a": "2-csv-el-formato-que-parece-fácil",
+   "p": "ud05-ficheros/ud05-teoria",
+   "n": "2"
+  },
+  "5.3": {
+   "t": "Ficheros de ancho fijo",
+   "a": "3-ficheros-de-ancho-fijo",
+   "p": "ud05-ficheros/ud05-teoria",
+   "n": "3"
+  },
+  "5.4": {
+   "t": "XML: árboles con etiquetas",
+   "a": "4-xml-árboles-con-etiquetas",
+   "p": "ud05-ficheros/ud05-teoria",
+   "n": "4"
+  },
+  "5.5": {
+   "t": "JSON y JSON Lines",
+   "a": "5-json-y-json-lines",
+   "p": "ud05-ficheros/ud05-teoria",
+   "n": "5"
+  },
+  "5.6": {
+   "t": "Transformar y combinar datos de ficheros",
+   "a": "6-transformar-y-combinar-datos-de-ficheros",
+   "p": "ud05-ficheros/ud05-teoria",
+   "n": "6"
+  },
+  "5.7": {
+   "t": "Generar, modificar y borrar datos en ficheros",
+   "a": "7-generar-modificar-y-borrar-datos-en-ficheros",
+   "p": "ud05-ficheros/ud05-teoria",
+   "n": "7"
+  },
+  "5.8": {
+   "t": "Automatizar la captura de ficheros",
+   "a": "8-automatizar-la-captura-de-ficheros",
+   "p": "ud05-ficheros/ud05-teoria",
+   "n": "8"
+  },
+  "5.9": {
+   "t": "Confidencialidad de los ficheros generados",
+   "a": "9-confidencialidad-de-los-ficheros-generados",
+   "p": "ud05-ficheros/ud05-teoria",
+   "n": "9"
+  },
+  "6.1": {
+   "t": "Otras fuentes: dónde están y cómo son",
+   "a": "1-otras-fuentes-dónde-están-y-cómo-son",
+   "p": "ud06-semantica-iot/ud06-teoria",
+   "n": "1"
+  },
+  "6.2": {
+   "t": "Datos enlazados y RDF",
+   "a": "2-datos-enlazados-y-rdf",
+   "p": "ud06-semantica-iot/ud06-teoria",
+   "n": "2"
+  },
+  "6.3": {
+   "t": "Vocabularios, ontologías y metadatos",
+   "a": "3-vocabularios-ontologías-y-metadatos",
+   "p": "ud06-semantica-iot/ud06-teoria",
+   "n": "3"
+  },
+  "6.4": {
+   "t": "SPARQL: consultar la web de datos",
+   "a": "4-sparql-consultar-la-web-de-datos",
+   "p": "ud06-semantica-iot/ud06-teoria",
+   "n": "4"
+  },
+  "6.5": {
+   "t": "Datos abiertos de las administraciones",
+   "a": "5-datos-abiertos-de-las-administraciones",
+   "p": "ud06-semantica-iot/ud06-teoria",
+   "n": "5"
+  },
+  "6.6": {
+   "t": "Sistemas SCADA: datos que salen de las máquinas",
+   "a": "6-sistemas-scada-datos-que-salen-de-las-máquinas",
+   "p": "ud06-semantica-iot/ud06-teoria",
+   "n": "6"
+  },
+  "6.7": {
+   "t": "OPC UA: leer variables de una instalación",
+   "a": "7-opc-ua-leer-variables-de-una-instalación",
+   "p": "ud06-semantica-iot/ud06-teoria",
+   "n": "7"
+  },
+  "6.8": {
+   "t": "MQTT y el procesamiento en el borde",
+   "a": "8-mqtt-y-el-procesamiento-en-el-borde",
+   "p": "ud06-semantica-iot/ud06-teoria",
+   "n": "8"
+  },
+  "7.1": {
+   "t": "Por qué y cuándo paralelizar",
+   "a": "1-por-qué-y-cuándo-paralelizar",
+   "p": "ud07-masivos-y-automatizacion/ud07-teoria",
+   "n": "1"
+  },
+  "7.2": {
+   "t": "Arquitecturas para datos masivos: SMP, MPP y distribuidas",
+   "a": "2-arquitecturas-para-datos-masivos-smp-mpp-y-distribuidas",
+   "p": "ud07-masivos-y-automatizacion/ud07-teoria",
+   "n": "2"
+  },
+  "7.3": {
+   "t": "Llevar el cálculo a los datos",
+   "a": "3-llevar-el-cálculo-a-los-datos",
+   "p": "ud07-masivos-y-automatizacion/ud07-teoria",
+   "n": "3"
+  },
+  "7.4": {
+   "t": "Paralelizar en bases de datos relacionales",
+   "a": "4-paralelizar-en-bases-de-datos-relacionales",
+   "p": "ud07-masivos-y-automatizacion/ud07-teoria",
+   "n": "4"
+  },
+  "7.5": {
+   "t": "Paralelizar en bases NoSQL",
+   "a": "5-paralelizar-en-bases-nosql",
+   "p": "ud07-masivos-y-automatizacion/ud07-teoria",
+   "n": "5"
+  },
+  "7.6": {
+   "t": "Paralelizar en Python: ficheros y fuentes externas",
+   "a": "6-paralelizar-en-python-ficheros-y-fuentes-externas",
+   "p": "ud07-masivos-y-automatizacion/ud07-teoria",
+   "n": "6"
+  },
+  "7.7": {
+   "t": "Apache Spark: un clúster para DataFrames",
+   "a": "7-apache-spark-un-clúster-para-dataframes",
+   "p": "ud07-masivos-y-automatizacion/ud07-teoria",
+   "n": "7"
+  },
+  "7.8": {
+   "t": "Automatizar el flujo ETL",
+   "a": "8-automatizar-el-flujo-etl",
+   "p": "ud07-masivos-y-automatizacion/ud07-teoria",
+   "n": "8"
+  }
+ },
+ "practicas": {
+  "1.1": {
+   "t": "Inventario de fuentes de BiciTuria",
+   "a": "práctica-11--inventario-de-fuentes-de-bicituria",
+   "p": "ud01-fuentes-de-datos/ud01-practicas"
+  },
+  "1.2": {
+   "t": "Los servicios de BiciTuria en marcha",
+   "a": "práctica-12--los-servicios-de-bicituria-en-marcha",
+   "p": "ud01-fuentes-de-datos/ud01-practicas"
+  },
+  "1.3": {
+   "t": "Un registro, cuatro formatos",
+   "a": "práctica-13--un-registro-cuatro-formatos",
+   "p": "ud01-fuentes-de-datos/ud01-practicas"
+  },
+  "1.4": {
+   "t": "Datos de una API y de la web",
+   "a": "práctica-14--datos-de-una-api-y-de-la-web",
+   "p": "ud01-fuentes-de-datos/ud01-practicas"
+  },
+  "1.5": {
+   "t": "Ficha de una fuente SCADA",
+   "a": "práctica-15--ficha-de-una-fuente-scada",
+   "p": "ud01-fuentes-de-datos/ud01-practicas"
+  },
+  "1.P": {
+   "t": "Catálogo de fuentes",
+   "a": "tarea-del-proyecto--catálogo-de-fuentes",
+   "p": "ud01-fuentes-de-datos/ud01-practicas"
+  },
+  "2.1": {
+   "t": "Conectar con la base operacional",
+   "a": "práctica-21--conectar-con-la-base-operacional",
+   "p": "ud02-extraer-sql/ud02-practicas"
+  },
+  "2.2": {
+   "t": "Explorar el catálogo de la fuente",
+   "a": "práctica-22--explorar-el-catálogo-de-la-fuente",
+   "p": "ud02-extraer-sql/ud02-practicas"
+  },
+  "2.3": {
+   "t": "Consultas en el origen",
+   "a": "práctica-23--consultas-en-el-origen",
+   "p": "ud02-extraer-sql/ud02-practicas"
+  },
+  "2.4": {
+   "t": "Combinar tablas: JOIN, subconsultas y ventanas",
+   "a": "práctica-24--combinar-tablas-join-subconsultas-y-ventanas",
+   "p": "ud02-extraer-sql/ud02-practicas"
+  },
+  "2.5": {
+   "t": "Varias fuentes, árboles y grafos",
+   "a": "práctica-25--varias-fuentes-árboles-y-grafos",
+   "p": "ud02-extraer-sql/ud02-practicas"
+  },
+  "2.6": {
+   "t": "Extracción incremental",
+   "a": "práctica-26--extracción-incremental",
+   "p": "ud02-extraer-sql/ud02-practicas"
+  },
+  "2.P": {
+   "t": "Extractor de la base operacional",
+   "a": "tarea-del-proyecto--extractor-de-la-base-operacional",
+   "p": "ud02-extraer-sql/ud02-practicas"
+  },
+  "3.1": {
+   "t": "Diseñar el almacén de BiciTuria",
+   "a": "práctica-31--diseñar-el-almacén-de-bicituria",
+   "p": "ud03-cargar-sql/ud03-practicas"
+  },
+  "3.2": {
+   "t": "Crear el almacén con DDL de tres maneras",
+   "a": "práctica-32--crear-el-almacén-con-ddl-de-tres-maneras",
+   "p": "ud03-cargar-sql/ud03-practicas"
+  },
+  "3.3": {
+   "t": "Cargar las dimensiones con DML",
+   "a": "práctica-33--cargar-las-dimensiones-con-dml",
+   "p": "ud03-cargar-sql/ud03-practicas"
+  },
+  "3.4": {
+   "t": "Transformar y cargar dentro de la base de datos",
+   "a": "práctica-34--transformar-y-cargar-dentro-de-la-base-de-datos",
+   "p": "ud03-cargar-sql/ud03-practicas"
+  },
+  "3.5": {
+   "t": "Carga masiva contra reloj",
+   "a": "práctica-35--carga-masiva-contra-reloj",
+   "p": "ud03-cargar-sql/ud03-practicas"
+  },
+  "3.6": {
+   "t": "Roles y permisos del almacén",
+   "a": "práctica-36--roles-y-permisos-del-almacén",
+   "p": "ud03-cargar-sql/ud03-practicas"
+  },
+  "3.P": {
+   "t": "El almacén en estrella",
+   "a": "tarea-del-proyecto--el-almacén-en-estrella",
+   "p": "ud03-cargar-sql/ud03-practicas"
+  },
+  "4.1": {
+   "t": "Conectar y explorar MongoDB",
+   "a": "práctica-41--conectar-y-explorar-mongodb",
+   "p": "ud04-nosql/ud04-practicas"
+  },
+  "4.2": {
+   "t": "Consultas y proyecciones",
+   "a": "práctica-42--consultas-y-proyecciones",
+   "p": "ud04-nosql/ud04-practicas"
+  },
+  "4.3": {
+   "t": "Agregaciones en el origen",
+   "a": "práctica-43--agregaciones-en-el-origen",
+   "p": "ud04-nosql/ud04-practicas"
+  },
+  "4.4": {
+   "t": "Colecciones con validación e índices",
+   "a": "práctica-44--colecciones-con-validación-e-índices",
+   "p": "ud04-nosql/ud04-practicas"
+  },
+  "4.5": {
+   "t": "Carga masiva de avisos y lecturas",
+   "a": "práctica-45--carga-masiva-de-avisos-y-lecturas",
+   "p": "ud04-nosql/ud04-practicas"
+  },
+  "4.6": {
+   "t": "Seguridad en MongoDB y Redis",
+   "a": "práctica-46--seguridad-en-mongodb-y-redis",
+   "p": "ud04-nosql/ud04-practicas"
+  },
+  "4.7": {
+   "t": "El estado en tiempo real con Redis",
+   "a": "práctica-47--el-estado-en-tiempo-real-con-redis",
+   "p": "ud04-nosql/ud04-practicas"
+  },
+  "4.P": {
+   "t": "Los avisos en MongoDB",
+   "a": "tarea-del-proyecto--los-avisos-en-mongodb",
+   "p": "ud04-nosql/ud04-practicas"
+  },
+  "5.1": {
+   "t": "Ficheros difíciles: inventario y lectura",
+   "a": "práctica-51--ficheros-difíciles-inventario-y-lectura",
+   "p": "ud05-ficheros/ud05-practicas"
+  },
+  "5.2": {
+   "t": "Ancho fijo y XML con XPath",
+   "a": "práctica-52--ancho-fijo-y-xml-con-xpath",
+   "p": "ud05-ficheros/ud05-practicas"
+  },
+  "5.3": {
+   "t": "JSON anidado y JSON Lines",
+   "a": "práctica-53--json-anidado-y-json-lines",
+   "p": "ud05-ficheros/ud05-practicas"
+  },
+  "5.4": {
+   "t": "Transformar y combinar formatos",
+   "a": "práctica-54--transformar-y-combinar-formatos",
+   "p": "ud05-ficheros/ud05-practicas"
+  },
+  "5.5": {
+   "t": "Generar y modificar ficheros",
+   "a": "práctica-55--generar-y-modificar-ficheros",
+   "p": "ud05-ficheros/ud05-practicas"
+  },
+  "5.6": {
+   "t": "Captura automática de ficheros",
+   "a": "práctica-56--captura-automática-de-ficheros",
+   "p": "ud05-ficheros/ud05-practicas"
+  },
+  "5.7": {
+   "t": "Ficheros confidenciales",
+   "a": "práctica-57--ficheros-confidenciales",
+   "p": "ud05-ficheros/ud05-practicas"
+  },
+  "5.P": {
+   "t": "Ficheros de entrada y salida",
+   "a": "tarea-del-proyecto--ficheros-de-entrada-y-salida",
+   "p": "ud05-ficheros/ud05-practicas"
+  },
+  "6.1": {
+   "t": "El catálogo de estaciones en RDF",
+   "a": "práctica-61--el-catálogo-de-estaciones-en-rdf",
+   "p": "ud06-semantica-iot/ud06-practicas"
+  },
+  "6.2": {
+   "t": "Enriquecer BiciTuria con Wikidata",
+   "a": "práctica-62--enriquecer-bicituria-con-wikidata",
+   "p": "ud06-semantica-iot/ud06-practicas"
+  },
+  "6.3": {
+   "t": "Leer el SCADA por OPC UA",
+   "a": "práctica-63--leer-el-scada-por-opc-ua",
+   "p": "ud06-semantica-iot/ud06-practicas"
+  },
+  "6.4": {
+   "t": "Sensores por MQTT con filtros en el borde",
+   "a": "práctica-64--sensores-por-mqtt-con-filtros-en-el-borde",
+   "p": "ud06-semantica-iot/ud06-practicas"
+  },
+  "6.P": {
+   "t": "Barrios y sensores",
+   "a": "tarea-del-proyecto--barrios-y-sensores",
+   "p": "ud06-semantica-iot/ud06-practicas"
+  },
+  "7.1": {
+   "t": "Medir y paralelizar la extracción relacional",
+   "a": "práctica-71--medir-y-paralelizar-la-extracción-relacional",
+   "p": "ud07-masivos-y-automatizacion/ud07-practicas"
+  },
+  "7.2": {
+   "t": "Carga paralela y tablas particionadas",
+   "a": "práctica-72--carga-paralela-y-tablas-particionadas",
+   "p": "ud07-masivos-y-automatizacion/ud07-practicas"
+  },
+  "7.3": {
+   "t": "MongoDB y Redis en paralelo",
+   "a": "práctica-73--mongodb-y-redis-en-paralelo",
+   "p": "ud07-masivos-y-automatizacion/ud07-practicas"
+  },
+  "7.4": {
+   "t": "Ficheros en paralelo con Polars y DuckDB",
+   "a": "práctica-74--ficheros-en-paralelo-con-polars-y-duckdb",
+   "p": "ud07-masivos-y-automatizacion/ud07-practicas"
+  },
+  "7.5": {
+   "t": "Fuentes externas concurrentes",
+   "a": "práctica-75--fuentes-externas-concurrentes",
+   "p": "ud07-masivos-y-automatizacion/ud07-practicas"
+  },
+  "7.6": {
+   "t": "Spark con dos millones de viajes",
+   "a": "práctica-76--spark-con-dos-millones-de-viajes",
+   "p": "ud07-masivos-y-automatizacion/ud07-practicas"
+  },
+  "7.P": {
+   "t": "El flujo nocturno",
+   "a": "tarea-del-proyecto--el-flujo-nocturno",
+   "p": "ud07-masivos-y-automatizacion/ud07-practicas"
+  }
+ },
+ "pra2teo": {
+  "1.1": [
+   "1.2",
+   "1.3"
+  ],
+  "1.2": [
+   "1.4"
+  ],
+  "1.3": [
+   "1.5"
+  ],
+  "1.4": [
+   "1.3",
+   "1.6"
+  ],
+  "1.5": [
+   "1.7"
+  ],
+  "1.P": [
+   "1.2",
+   "1.3"
+  ],
+  "2.1": [
+   "2.1"
+  ],
+  "2.2": [
+   "2.2"
+  ],
+  "2.3": [
+   "2.3",
+   "2.4"
+  ],
+  "2.4": [
+   "2.5"
+  ],
+  "2.5": [
+   "2.6"
+  ],
+  "2.6": [
+   "2.3",
+   "2.7"
+  ],
+  "2.P": [
+   "2.1",
+   "2.7"
+  ],
+  "3.1": [
+   "3.3",
+   "3.4"
+  ],
+  "3.2": [
+   "3.1"
+  ],
+  "3.3": [
+   "3.2"
+  ],
+  "3.4": [
+   "3.5"
+  ],
+  "3.5": [
+   "3.7"
+  ],
+  "3.6": [
+   "3.6"
+  ],
+  "3.P": [
+   "3.4",
+   "3.7"
+  ],
+  "4.1": [
+   "4.1",
+   "4.2"
+  ],
+  "4.2": [
+   "4.3"
+  ],
+  "4.3": [
+   "4.4"
+  ],
+  "4.4": [
+   "4.5"
+  ],
+  "4.5": [
+   "4.6"
+  ],
+  "4.6": [
+   "4.7"
+  ],
+  "4.7": [
+   "4.8"
+  ],
+  "4.P": [
+   "4.5",
+   "4.6"
+  ],
+  "5.1": [
+   "5.1",
+   "5.2"
+  ],
+  "5.2": [
+   "5.3",
+   "5.4"
+  ],
+  "5.3": [
+   "5.5"
+  ],
+  "5.4": [
+   "5.6"
+  ],
+  "5.5": [
+   "5.7"
+  ],
+  "5.6": [
+   "5.8"
+  ],
+  "5.7": [
+   "5.9"
+  ],
+  "5.P": [
+   "5.7",
+   "5.8"
+  ],
+  "6.1": [
+   "6.2",
+   "6.3"
+  ],
+  "6.2": [
+   "6.4",
+   "6.5"
+  ],
+  "6.3": [
+   "6.6",
+   "6.7"
+  ],
+  "6.4": [
+   "6.7",
+   "6.8"
+  ],
+  "6.P": [
+   "6.4",
+   "6.8"
+  ],
+  "7.1": [
+   "7.2",
+   "7.3",
+   "7.4"
+  ],
+  "7.2": [
+   "7.4"
+  ],
+  "7.3": [
+   "7.5"
+  ],
+  "7.4": [
+   "7.6"
+  ],
+  "7.5": [
+   "7.6"
+  ],
+  "7.6": [
+   "7.7"
+  ],
+  "7.P": [
+   "7.8"
+  ]
+ },
+ "teo2pra": {
+  "1.2": [
+   "1.1",
+   "1.P"
+  ],
+  "1.3": [
+   "1.1",
+   "1.4",
+   "1.P"
+  ],
+  "1.4": [
+   "1.2"
+  ],
+  "1.5": [
+   "1.3"
+  ],
+  "1.6": [
+   "1.4"
+  ],
+  "1.7": [
+   "1.5"
+  ],
+  "2.1": [
+   "2.1",
+   "2.P"
+  ],
+  "2.2": [
+   "2.2"
+  ],
+  "2.3": [
+   "2.3",
+   "2.6"
+  ],
+  "2.4": [
+   "2.3"
+  ],
+  "2.5": [
+   "2.4"
+  ],
+  "2.6": [
+   "2.5"
+  ],
+  "2.7": [
+   "2.6",
+   "2.P"
+  ],
+  "3.3": [
+   "3.1"
+  ],
+  "3.4": [
+   "3.1",
+   "3.P"
+  ],
+  "3.1": [
+   "3.2"
+  ],
+  "3.2": [
+   "3.3"
+  ],
+  "3.5": [
+   "3.4"
+  ],
+  "3.7": [
+   "3.5",
+   "3.P"
+  ],
+  "3.6": [
+   "3.6"
+  ],
+  "4.1": [
+   "4.1"
+  ],
+  "4.2": [
+   "4.1"
+  ],
+  "4.3": [
+   "4.2"
+  ],
+  "4.4": [
+   "4.3"
+  ],
+  "4.5": [
+   "4.4",
+   "4.P"
+  ],
+  "4.6": [
+   "4.5",
+   "4.P"
+  ],
+  "4.7": [
+   "4.6"
+  ],
+  "4.8": [
+   "4.7"
+  ],
+  "5.1": [
+   "5.1"
+  ],
+  "5.2": [
+   "5.1"
+  ],
+  "5.3": [
+   "5.2"
+  ],
+  "5.4": [
+   "5.2"
+  ],
+  "5.5": [
+   "5.3"
+  ],
+  "5.6": [
+   "5.4"
+  ],
+  "5.7": [
+   "5.5",
+   "5.P"
+  ],
+  "5.8": [
+   "5.6",
+   "5.P"
+  ],
+  "5.9": [
+   "5.7"
+  ],
+  "6.2": [
+   "6.1"
+  ],
+  "6.3": [
+   "6.1"
+  ],
+  "6.4": [
+   "6.2",
+   "6.P"
+  ],
+  "6.5": [
+   "6.2"
+  ],
+  "6.6": [
+   "6.3"
+  ],
+  "6.7": [
+   "6.3",
+   "6.4"
+  ],
+  "6.8": [
+   "6.4",
+   "6.P"
+  ],
+  "7.2": [
+   "7.1"
+  ],
+  "7.3": [
+   "7.1"
+  ],
+  "7.4": [
+   "7.1",
+   "7.2"
+  ],
+  "7.5": [
+   "7.3"
+  ],
+  "7.6": [
+   "7.4",
+   "7.5"
+  ],
+  "7.7": [
+   "7.6"
+  ],
+  "7.8": [
+   "7.P"
+  ]
+ }
+}
