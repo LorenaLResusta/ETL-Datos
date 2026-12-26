@@ -292,3 +292,6 @@ Redis es ideal como **destino** del estado actual (la app lee las bicis libres) 
   answer: 1
   explain: "Redis es una base clave-valor en memoria, perfecta para valores actuales leídos muy a menudo."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud04-nosql/ud04-juego/): quiz, parejas y caza de errores.

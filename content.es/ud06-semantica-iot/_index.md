@@ -13,5 +13,6 @@ Dos fuentes muy distintas cierran el recorrido: la **web semántica**, donde los
 |---|---|
 | [Teoría](/ud06-semantica-iot/ud06-teoria/) | Datos enlazados, RDF, RDFS y OWL, SPARQL, Wikidata y datos abiertos, SCADA, OPC UA, MQTT, filtros en el borde (6 h) |
 | [Prácticas](/ud06-semantica-iot/ud06-practicas/) | RDF con rdflib, consultas SPARQL a Wikidata, servidor OPC UA simulado, sensores por MQTT y tarea del proyecto (8 h) |
+| [Juego](/ud06-semantica-iot/ud06-juego/) | Quiz, parejas y caza de errores para ganar la medalla |
 
 **Duración:** 14 horas (6 h de teoría y 8 h de prácticas).

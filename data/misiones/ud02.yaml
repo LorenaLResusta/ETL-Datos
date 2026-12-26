@@ -1,0 +1,48 @@
+quiz:
+- q: "¿Qué hace un pool de conexiones?"
+  o: ["Reutiliza conexiones abiertas", "Cifra datos", "Crea tablas", "Borra sesiones"]
+  e: "Abrir una conexión es lento."
+  ref: "1-conectores-y-pasarelas"
+- q: "¿Por qué se filtra en el origen?"
+  o: ["Para mover menos datos", "Para ordenar", "Para cifrar", "Por costumbre"]
+  e: "Deja que la base de datos haga lo que mejor sabe hacer."
+  ref: "4-filtrar-y-transformar-en-el-origen"
+- q: "¿Qué diferencia una función de ventana de un `GROUP BY`?"
+  o: ["La ventana conserva todas las filas", "Ninguna", "La ventana borra filas", "`GROUP BY` es más lento siempre"]
+  e: "Puedes tener cada viaje junto a la media de su estación."
+  ref: "5-operaciones-complejas-de-transformación"
+- q: "Necesitas leer 50 millones de filas. ¿Cómo?"
+  o: ["Por lotes, con un cursor del servidor", "Todas en una lista", "Con capturas", "En un correo"]
+  e: "Así la memoria no crece sin control."
+  ref: "3-tres-maneras-de-extraer"
+- q: "¿Qué es una marca de agua?"
+  o: ["Hasta dónde se leyó la última vez", "Un logotipo", "Un cifrado", "Una copia"]
+  e: "La siguiente extracción empieza ahí."
+  ref: "7-extracciones-incrementales"
+- q: "Se corrige un viaje antiguo en el origen. ¿Qué marca lo detecta?"
+  o: ["La fecha de modificación", "El identificador", "La fecha del viaje", "Ninguna"]
+  e: "Un borrado, en cambio, no lo detecta ninguna marca."
+  ref: "7-extracciones-incrementales"
+- q: "¿Contra qué base lanzas una extracción pesada?"
+  o: ["Contra una réplica", "Contra la principal en hora punta", "Contra el portátil", "Da igual"]
+  e: "No debe notarse en el servicio."
+  ref: "2-localizar-los-datos"
+parejas:
+- ["ODBC", "Conector estándar entre programas y bases"]
+- ["Extracción completa", "Se lee todo cada vez"]
+- ["Extracción incremental", "Solo lo nuevo"]
+- ["CDC", "Lee los cambios del registro de la base"]
+- ["CTE", "Consulta con nombre (WITH)"]
+- ["`LAG`", "Valor de la fila anterior"]
+caza:
+  titulo: "Extracción incremental en Python con tres fallos"
+  lineas:
+  - ["import os, psycopg"]
+  - ["marca = lee_marca()   # 2026-05-01 03:00"]
+  - ["with psycopg.connect(os.environ[\"DB_URL\"]) as con:"]
+  - ["    with con.cursor(name=\"viajes\") as cur:"]
+  - ["        cur.execute(f\"SELECT * FROM viaje WHERE modificado > '{marca}'\")", "Monta el SQL con texto. Se usan parámetros: %s y (marca,)."]
+  - ["        filas = cur.fetchall()", "Carga todo en memoria y pierde la ventaja del cursor. Se usa fetchmany."]
+  - ["        guarda_marca(datetime.now())", "Guarda la marca antes de cargar y con la hora actual. Se guarda al final, con el máximo leído."]
+  - ["        carga(filas)"]
+  - ["print(\"fin\")"]

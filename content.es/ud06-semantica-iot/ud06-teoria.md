@@ -323,3 +323,6 @@ Seguridad mínima de un intermediario MQTT real: usuarios con contraseña (`allo
   answer: 1
   explain: "Es el procesamiento en el borde: solo viaja lo necesario."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud06-semantica-iot/ud06-juego/): quiz, parejas y caza de errores.

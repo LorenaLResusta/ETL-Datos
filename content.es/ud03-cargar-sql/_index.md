@@ -13,5 +13,6 @@ Los datos extraídos tienen que ir a algún sitio. Diseñas el almacén de BiciT
 |---|---|
 | [Teoría](/ud03-cargar-sql/ud03-teoria/) | DDL, DML, OLTP frente a OLAP, esquema en estrella, tablas de hechos y dimensiones, ELT con INSERT … SELECT, DCL y seguridad por filas, COPY y carga masiva (6 h) |
 | [Prácticas](/ud03-cargar-sql/ud03-practicas/) | Diseñar el almacén, crearlo, cargar dimensiones y hechos, carga masiva, permisos y tarea del proyecto (10 h) |
+| [Juego](/ud03-cargar-sql/ud03-juego/) | Quiz, parejas y caza de errores para ganar la medalla |
 
 **Duración:** 16 horas (6 h de teoría y 10 h de prácticas).

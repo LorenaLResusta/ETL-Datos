@@ -1,0 +1,50 @@
+quiz:
+- q: "¿Qué restricción impide un viaje de una estación que no existe?"
+  o: ["La clave ajena", "NOT NULL", "Un índice", "Un comentario"]
+  e: "Mejor que lo pare la base que descubrirlo en el informe."
+  ref: "1-crear-las-estructuras-con-ddl"
+- q: "¿Qué guarda la tabla de hechos?"
+  o: ["Los sucesos con sus medidas", "Las descripciones", "Los usuarios", "Los permisos"]
+  e: "Un viaje, con minutos y kilómetros."
+  ref: "4-el-esquema-en-estrella"
+- q: "¿Qué guarda una dimensión?"
+  o: ["El contexto: qué, dónde, cuándo", "Las medidas", "Las copias", "Los errores"]
+  e: "Fecha, estación y tipo de abono."
+  ref: "4-el-esquema-en-estrella"
+- q: "¿Qué hace `ON CONFLICT DO UPDATE`?"
+  o: ["Si la fila existe, la actualiza", "Borra la tabla", "Ignora todo", "Crea un índice"]
+  e: "Permite repetir la carga sin duplicar."
+  ref: "2-cargar-actualizar-y-borrar-con-dml"
+- q: "Una estación cambia de nombre y quieres conservar el histórico. ¿Qué usas?"
+  o: ["Una dimensión de cambio lento de tipo 2", "Borrar la antigua", "Otra base", "Nada"]
+  e: "Se crea una fila nueva con fechas de validez."
+  ref: "4-el-esquema-en-estrella"
+- q: "¿Qué orden quita un permiso?"
+  o: ["`REVOKE`", "`GRANT`", "`DROP`", "`DELETE`"]
+  e: "Da permisos a roles, no a personas sueltas."
+  ref: "6-roles-y-permisos-con-dcl"
+- q: "¿Qué se hace con los índices antes de una carga enorme inicial?"
+  o: ["Crearlos después de cargar", "Crear el doble", "Cifrarlos", "Nada"]
+  e: "Actualizarlos fila a fila ralentiza mucho."
+  ref: "7-carga-masiva"
+parejas:
+- ["DDL", "Crea estructuras"]
+- ["DML", "Cambia datos"]
+- ["DCL", "Da y quita permisos"]
+- ["`COPY`", "Carga masiva"]
+- ["Vista materializada", "Consulta guardada en disco"]
+- ["Tabla de preparación", "Zona previa a la carga final"]
+caza:
+  titulo: "Carga en el almacén con tres errores"
+  lineas:
+  - ["BEGIN;"]
+  - ["CREATE TEMP TABLE prep (LIKE hecho_viaje);"]
+  - ["COPY prep FROM STDIN WITH (FORMAT csv, HEADER);"]
+  - ["DELETE FROM hecho_viaje;", "Vacía todo el histórico. Solo se tocan los días que se cargan."]
+  - ["INSERT INTO hecho_viaje"]
+  - ["SELECT DISTINCT * FROM prep"]
+  - ["ON CONFLICT (viaje_id) DO UPDATE SET minutos = EXCLUDED.minutos;"]
+  - ["-- se guardan los errores aparte"]
+  - ["COMMIT;"]
+  - ["GRANT ALL ON hecho_viaje TO analista;", "Quien analiza solo lee: GRANT SELECT."]
+  - ["-- ¿coinciden las filas del origen y del destino? No hace falta mirarlo", "Contar filas y sumar medidas es la comprobación básica."]
