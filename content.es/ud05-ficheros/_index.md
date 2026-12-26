@@ -13,5 +13,6 @@ Los ficheros siguen siendo el idioma común entre sistemas: exportaciones, datos
 |---|---|
 | [Teoría](/ud05-ficheros/ud05-teoria/) | Ficheros planos y codificación, CSV con csv y pandas, ancho fijo, XML con ElementTree, lxml y XPath, JSON y JSON Lines, Parquet, almacenamiento de objetos, cifrado (7 h) |
 | [Prácticas](/ud05-ficheros/ud05-practicas/) | Leer formatos difíciles, transformar y combinar, generar XML y JSON, modificar ficheros, cifrar y tarea del proyecto (11 h) |
+| [Juego](/ud05-ficheros/ud05-juego/) | Quiz, parejas y caza de errores para ganar la medalla |
 
 **Duración:** 18 horas (7 h de teoría y 11 h de prácticas).

@@ -1,0 +1,48 @@
+quiz:
+- q: "¿Qué significa ETL?"
+  o: ["Extraer, transformar y cargar", "Editar, traducir y leer", "Enviar, tratar y listar", "Entrar, trabajar y salir"]
+  e: "En ELT se carga primero y se transforma en el destino."
+  ref: "1-extraer-transformar-y-cargar"
+- q: "Un vídeo, ¿qué tipo de dato es?"
+  o: ["No estructurado", "Estructurado", "Semiestructurado", "Relacional"]
+  e: "JSON y XML son semiestructurados."
+  ref: "6-datos-no-estructurados-y-la-web-semántica"
+- q: "¿Qué base eliges si los datos tienen relaciones claras y hay transacciones?"
+  o: ["Una SQL", "Una de documentos", "Una de clave-valor", "Un fichero de texto"]
+  e: "NoSQL encaja con esquemas que cambian o con mucho volumen."
+  ref: "4-bases-de-datos-sql-y-nosql"
+- q: "¿Qué diferencia hay entre una fuente interna y una externa?"
+  o: ["La interna la controla tu organización", "La interna es más rápida", "La externa es siempre de pago", "Ninguna"]
+  e: "En una externa no decides ni el formato ni los cambios."
+  ref: "3-clasificar-las-fuentes-de-datos"
+- q: "¿Qué es un catálogo de datos?"
+  o: ["La lista de qué datos hay, dónde y de quién son", "Un folleto", "Una copia", "Un gráfico"]
+  e: "Ahorra preguntar por los pasillos."
+  ref: "2-dónde-están-los-datos"
+- q: "Un sensor envía un dato por segundo. ¿Cuántos al día?"
+  o: ["86.400", "3.600", "1.440", "24"]
+  e: "Multiplica por el número de estaciones y verás por qué se resume."
+  ref: "7-datos-de-sistemas-scada-e-iot"
+- q: "¿Cuándo necesitas una plataforma de datos masivos?"
+  o: ["Cuando no caben o no se procesan a tiempo en una máquina", "Siempre", "Con más de 100 filas", "Para un CSV"]
+  e: "Un buen portátil procesa varios gigas."
+  ref: "8-plataformas-para-datos-masivos"
+parejas:
+- ["CSV", "Texto con separadores"]
+- ["JSON", "Objetos anidados"]
+- ["XML", "Etiquetas y esquemas"]
+- ["SCADA", "Supervisión industrial"]
+- ["Lago de datos", "Guarda datos en bruto"]
+- ["Almacén de datos", "Datos listos para analizar"]
+caza:
+  titulo: "Inventario de fuentes con tres errores"
+  lineas:
+  - ["Fuente       Tipo                 Formato     Frecuencia"]
+  - ["viajes       interna              PostgreSQL  continua"]
+  - ["estaciones   interna              CSV         mensual"]
+  - ["tiempo       externa              JSON        cada hora"]
+  - ["avisos       interna, estructurada texto libre diaria", "El texto libre es no estructurado."]
+  - ["ocupacion    interna              MQTT        cada minuto"]
+  - ["usuarios     externa              PostgreSQL  diaria", "La gestiona BiciTuria: es interna."]
+  - ["fiestas      externa              XML         anual"]
+  - ["Responsable de cada fuente: por decidir más adelante", "Sin responsable, nadie arregla los fallos. Se apunta desde el principio."]

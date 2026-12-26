@@ -1,0 +1,48 @@
+quiz:
+- q: "¿De qué tres partes se compone un dato en RDF?"
+  o: ["Sujeto, predicado y objeto", "Fila, columna y tabla", "Clave, valor y tipo", "Nombre, fecha y lugar"]
+  e: "«València · está en · España»."
+  ref: "2-datos-enlazados-y-rdf"
+- q: "¿Para qué sirve una URI en datos enlazados?"
+  o: ["Para identificar algo sin ambigüedad en todo el mundo", "Para cifrar", "Para acortar enlaces", "Para contar visitas"]
+  e: "Hay muchas «Valencia», pero cada una tiene su URI."
+  ref: "2-datos-enlazados-y-rdf"
+- q: "¿Qué miras antes de usar datos abiertos?"
+  o: ["La licencia, la fecha y quién los publica", "El color", "El número de descargas", "Nada"]
+  e: "La licencia dice qué puedes hacer y cómo citar."
+  ref: "5-datos-abiertos-de-las-administraciones"
+- q: "¿Qué hace un suscriptor MQTT con `+` en un tema?"
+  o: ["Acepta cualquier valor en ese nivel", "Suma valores", "Cifra", "Repite"]
+  e: "`#` acepta todos los niveles siguientes."
+  ref: "8-mqtt-y-el-procesamiento-en-el-borde"
+- q: "¿Qué QoS de MQTT asegura que el mensaje llega al menos una vez?"
+  o: ["1", "0", "3", "-1"]
+  e: "Puede llegar repetido. El 2 lo entrega una sola vez."
+  ref: "8-mqtt-y-el-procesamiento-en-el-borde"
+- q: "¿Qué aporta OPC UA?"
+  o: ["Leer máquinas de fabricantes distintos con el mismo estándar", "Fabricar sensores", "Páginas web", "Copias"]
+  e: "Cada variable lleva tipo, unidad, calidad y hora."
+  ref: "7-opc-ua-leer-variables-de-una-instalación"
+- q: "¿Qué es procesar en el borde?"
+  o: ["Calcular cerca del sensor y enviar solo lo útil", "Procesar al final", "Usar el borde de la pantalla", "Guardar en papel"]
+  e: "Menos tráfico y respuesta más rápida."
+  ref: "8-mqtt-y-el-procesamiento-en-el-borde"
+parejas:
+- ["SPARQL", "Consulta datos RDF"]
+- ["Ontología", "Conceptos y sus relaciones"]
+- ["DCAT", "Describe catálogos de datos"]
+- ["Broker", "Reparte los mensajes MQTT"]
+- ["Wikidata", "Base de conocimiento libre"]
+- ["CKAN", "Portal de datos abiertos"]
+caza:
+  titulo: "Consulta SPARQL y suscripción con tres errores"
+  lineas:
+  - ["SELECT ?barrio ?nombre WHERE {"]
+  - ["  ?barrio wdt:P31 wd:Q123705 ."]
+  - ["  ?barrio wdt:P131 wd:Q8818   # falta el punto entre tripletas", "Cada tripleta termina en punto si viene otra detrás."]
+  - ["  ?barrio rdfs:label ?nombre ."]
+  - ["  FILTER(LANG(?nombre) = \"es\")"]
+  - ["}   # sin LIMIT, contra un servidor público", "Puede agotar el tiempo y molestar a los demás. Prueba primero con LIMIT 20."]
+  - [""]
+  - ["mosquitto_sub -h broker.example -p 8883 --cafile ca.crt \\"]
+  - ["  -t 'bici/#/ocupacion'", "# solo puede ir al final. Para un nivel intermedio se usa +."]

@@ -1,0 +1,51 @@
+quiz:
+- q: "Un campo contiene una coma. ¿Cómo se escribe en CSV?"
+  o: ["Entre comillas", "Con dos comas", "No se puede", "En mayúsculas"]
+  e: "`\"Calle Mar, 3\"` es un solo campo."
+  ref: "2-csv-el-formato-que-parece-fácil"
+- q: "¿Qué ventaja tiene JSON Lines?"
+  o: ["Se lee línea a línea y se puede añadir al final", "Es más bonito", "Cifra", "No usa llaves"]
+  e: "Con un JSON enorme hay que leerlo entero."
+  ref: "5-json-y-json-lines"
+- q: "¿Cómo sabes qué contiene un fichero sin fiarte de la extensión?"
+  o: ["Mirando sus primeros bytes, por ejemplo con `file`", "Por el nombre", "Por el tamaño", "Por la fecha"]
+  e: "Un `.csv` puede ser un Excel renombrado."
+  ref: "1-localizar-un-fichero-y-saber-qué-contiene"
+- q: "¿Qué parámetro lee un CSV grande por partes?"
+  o: ["`chunksize`", "`encoding`", "`sep`", "`header`"]
+  e: "Procesas cada trozo y sumas los resultados."
+  ref: "2-csv-el-formato-que-parece-fácil"
+- q: "¿Cómo compruebas que un fichero ha llegado completo?"
+  o: ["Con su suma de comprobación", "Abriéndolo", "Por el icono", "Por el nombre"]
+  e: "Compara el SHA-256 con el que envía el origen."
+  ref: "8-automatizar-la-captura-de-ficheros"
+- q: "El proceso lee un fichero que aún se está copiando. ¿Cómo lo evitas?"
+  o: ["Se escribe con otro nombre y se renombra al acabar", "Se lee más rápido", "Se copia dos veces", "No se puede"]
+  e: "El cambio de nombre es instantáneo."
+  ref: "7-generar-modificar-y-borrar-datos-en-ficheros"
+- q: "Vas a compartir viajes con una universidad. ¿Qué haces?"
+  o: ["Quitar o agrupar lo que identifique a personas", "Enviarlo todo", "Cambiar el nombre del fichero", "Ponerlo en una web"]
+  e: "Origen, destino y hora juntos pueden identificar a alguien."
+  ref: "9-confidencialidad-de-los-ficheros-generados"
+parejas:
+- ["`sep`", "Separador de columnas"]
+- ["`decimal`", "Coma o punto decimal"]
+- ["UTF-8", "Codificación recomendada"]
+- ["XPath", "Señala partes de un XML"]
+- ["`read_fwf`", "Lee columnas de ancho fijo"]
+- ["`iterparse`", "Lee un XML poco a poco"]
+caza:
+  titulo: "Lectura de un CSV con tres fallos"
+  lineas:
+  - ["import pandas as pd"]
+  - ["df = pd.read_csv("]
+  - ["    \"viajes.csv\","]
+  - ["    sep=\",\",  # el fichero usa punto y coma", "Quedaría todo en una columna. Es sep=\";\"."]
+  - ["    encoding=\"utf-8\","]
+  - ["    dtype={\"cp\": int},", "El código postal 03001 perdería el cero. Se lee como texto."]
+  - ["    parse_dates=[\"inicio\"],"]
+  - ["    decimal=\",\","]
+  - [")"]
+  - ["df = df.drop_duplicates()"]
+  - ["assert len(df) > 0"]
+  - ["df.to_csv(\"viajes.csv\", index=False)", "Pisa el original. Se guarda con otro nombre, para poder repetir."]

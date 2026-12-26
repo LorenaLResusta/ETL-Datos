@@ -1,0 +1,49 @@
+quiz:
+- q: "¿Qué base NoSQL encaja para «quién conoce a quién»?"
+  o: ["Una de grafos", "Una de clave-valor", "Una de documentos", "Una de columnas"]
+  e: "Recorre relaciones muy deprisa."
+  ref: "1-qué-base-nosql-para-qué-dato"
+- q: "¿Qué hace `$unwind`?"
+  o: ["Crea un documento por cada elemento de un array", "Ordena", "Borra", "Cuenta"]
+  e: "Útil antes de agrupar por esos elementos."
+  ref: "4-transformar-en-el-origen-la-canalización-de-agregación"
+- q: "¿Qué comprueba una validación de esquema en MongoDB?"
+  o: ["Que los documentos tengan los campos y tipos acordados", "La ortografía", "La velocidad", "El idioma"]
+  e: "NoSQL no significa sin reglas."
+  ref: "5-definir-estructuras"
+- q: "¿Qué hace `upsert=True`?"
+  o: ["Actualiza y, si no existe, inserta", "Borra", "Sube un fichero", "Ordena"]
+  e: "Ideal para repetir una carga sin duplicar."
+  ref: "6-cargar-actualizar-y-borrar"
+- q: "¿Qué clave de Redis se borra sola a los 60 segundos?"
+  o: ["Una con `EX 60`", "Una de 60 letras", "Todas", "Ninguna"]
+  e: "La caducidad evita datos viejos en caché."
+  ref: "8-redis-clave-valor-en-memoria"
+- q: "¿Qué proyección devuelve solo nombre y barrio?"
+  o: ["`{\"nombre\": 1, \"barrio\": 1, \"_id\": 0}`", "`{\"nombre\", \"barrio\"}`", "`[nombre, barrio]`", "`SELECT nombre, barrio`"]
+  e: "`_id` sale siempre si no lo quitas."
+  ref: "3-consultar-documentos"
+- q: "¿Qué debe tener siempre una base accesible por red?"
+  o: ["Usuario, permisos mínimos y cifrado", "Un nombre bonito", "Muchos índices", "Dos discos"]
+  e: "Una base abierta se descubre en minutos."
+  ref: "7-seguridad-en-bases-nosql"
+parejas:
+- ["`$match`", "Filtra"]
+- ["`$group`", "Agrupa y suma"]
+- ["`$project`", "Elige campos"]
+- ["`$lookup`", "Une colecciones"]
+- ["`bulk_write`", "Muchas operaciones en una llamada"]
+- ["Cassandra", "Columnas anchas, mucha escritura"]
+caza:
+  titulo: "Canalización en pymongo con tres fallos"
+  lineas:
+  - ["resultado = db.avisos.aggregate(["]
+  - ["    {\"$group\": {\"_id\": \"$estacion\", \"n\": {\"$sum\": 1}}},"]
+  - ["    {\"$match\": {\"estado\": \"abierto\"}},", "Tras agrupar ya no existe «estado». El filtro va antes de $group."]
+  - ["    {\"$sort\": {\"n\": -1}},"]
+  - ["    {\"$limit\": 10},"]
+  - ["])"]
+  - ["for r in resultado:"]
+  - ["    print(r[\"estacion\"], r[\"n\"])", "El valor agrupado está en r[\"_id\"]."]
+  - ["db.avisos.delete_many({})  # quita los cerrados", "Un filtro vacío borra todo. Es {\"estado\": \"cerrado\"}."]
+  - ["db.avisos.create_index(\"estacion\")"]

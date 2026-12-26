@@ -270,3 +270,6 @@ Y una idea clave para mejorar los tiempos: **procesar cerca de las fuentes**. En
   answer: 1
   explain: "Mover el cálculo a los datos reduce la transferencia y aprovecha la potencia de cada nodo."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud01-fuentes-de-datos/ud01-juego/): quiz, parejas y caza de errores.

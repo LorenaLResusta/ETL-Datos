@@ -13,5 +13,6 @@ Hay datos que no encajan en tablas: avisos con campos variables, lecturas de sen
 |---|---|
 | [Teoría](/ud04-nosql/ud04-teoria/) | Familias NoSQL, MongoDB: documentos, find, proyección, agregación, $lookup, validación de esquema, índices, insert_many y bulk_write, usuarios y roles, Redis (7 h) |
 | [Prácticas](/ud04-nosql/ud04-practicas/) | Conectar con MongoDB, consultas y agregaciones, crear colecciones con validación, carga masiva, seguridad, Redis y tarea del proyecto (11 h) |
+| [Juego](/ud04-nosql/ud04-juego/) | Quiz, parejas y caza de errores para ganar la medalla |
 
 **Duración:** 18 horas (7 h de teoría y 11 h de prácticas).

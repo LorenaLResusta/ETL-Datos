@@ -306,6 +306,9 @@ Y tres buenas prácticas para cualquier extracción:
 - **Registrar** cada ejecución: cuándo, cuántas filas, cuánto tardó, si falló.
 - **Hacerla repetible**: si falla a mitad, volver a lanzarla no debe duplicar ni perder datos.
 
+> [!WARNING]
+> **Error típico:** guardar la marca antes de terminar la carga. Si falla a mitad, esos datos no se volverán a leer nunca. Primero carga, después marca.
+
 {{< practicas "2.7" >}}
 
 ## Autoevaluación
@@ -336,3 +339,6 @@ Y tres buenas prácticas para cualquier extracción:
   answer: 1
   explain: "Una fila antigua que cambia conserva su identificador y no se vuelve a extraer."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud02-extraer-sql/ud02-juego/): quiz, parejas y caza de errores.

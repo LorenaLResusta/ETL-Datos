@@ -127,6 +127,9 @@ pasos:
     viaje: [{de: b, a: mal, t: "cp1252", c: 1}]
 {{< /animacion >}}
 
+> [!TIP]
+> **Abre el fichero como texto antes que con pandas.** Con `head -3` verás el separador, las comillas y los decimales. Son diez segundos.
+
 {{< practicas "5.2" >}}
 
 ## 3. Ficheros de ancho fijo
@@ -383,3 +386,6 @@ Seudonimizar no es anonimizar: un fichero seudonimizado sigue siendo un dato per
   answer: 1
   explain: "La seudonimización reduce el riesgo, pero el RGPD sigue considerándolo dato personal."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud05-ficheros/ud05-juego/): quiz, parejas y caza de errores.

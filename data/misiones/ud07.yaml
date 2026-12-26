@@ -1,0 +1,49 @@
+quiz:
+- q: "¿Qué es una tarea fácil de paralelizar?"
+  o: ["Una que se parte en trozos independientes", "Una que depende del paso anterior", "Una muy corta", "Ninguna"]
+  e: "Por ejemplo, un fichero por mes."
+  ref: "1-por-qué-y-cuándo-paralelizar"
+- q: "¿Qué usas en Python para muchas descargas a la vez?"
+  o: ["Hilos o `asyncio`: casi todo es esperar", "Procesos", "Una GPU", "Nada"]
+  e: "Para cálculo intenso, procesos."
+  ref: "6-paralelizar-en-python-ficheros-y-fuentes-externas"
+- q: "¿Qué es *data skew* o reparto desigual?"
+  o: ["Una partición tiene muchos más datos que las demás", "Un error de tipo", "Un gráfico torcido", "Un cifrado"]
+  e: "Todos esperan a la partición más lenta."
+  ref: "2-arquitecturas-para-datos-masivos-smp-mpp-y-distribuidas"
+- q: "¿Por qué Spark no calcula nada hasta que pides un resultado?"
+  o: ["Es perezoso: así optimiza el plan completo", "Está roto", "Falta memoria", "Por seguridad"]
+  e: "`count()` o `write` ponen en marcha el trabajo."
+  ref: "7-apache-spark-un-clúster-para-dataframes"
+- q: "¿Qué mejora llevar el cálculo a los datos?"
+  o: ["Se mueven menos datos por la red", "Se gastan más discos", "Se evita programar", "Nada"]
+  e: "La red suele ser lo más lento."
+  ref: "3-llevar-el-cálculo-a-los-datos"
+- q: "¿Qué hace un orquestador como Airflow?"
+  o: ["Ejecuta las tareas en orden, con reintentos y avisos", "Toca música", "Guarda datos", "Dibuja gráficos"]
+  e: "Sabe qué depende de qué."
+  ref: "8-automatizar-el-flujo-etl"
+- q: "¿Qué es un reintento con espera creciente?"
+  o: ["Esperar más tras cada fallo", "Repetir sin parar", "Rendirse", "Esperar siempre igual"]
+  e: "Da tiempo al servicio a recuperarse."
+  ref: "8-automatizar-el-flujo-etl"
+parejas:
+- ["SMP", "Varios procesadores con memoria común"]
+- ["MPP", "Cada nodo con sus datos"]
+- ["Shuffle", "Mover datos entre nodos"]
+- ["DAG", "Tareas y dependencias sin ciclos"]
+- ["Partición", "Trozo que procesa una tarea"]
+- ["Idempotencia", "Repetir da el mismo resultado"]
+caza:
+  titulo: "Trabajo de Spark con tres fallos"
+  lineas:
+  - ["from pyspark.sql import SparkSession, functions as F"]
+  - ["spark = SparkSession.builder.appName(\"bici\").getOrCreate()"]
+  - ["viajes = spark.read.parquet(\"viajes/\")"]
+  - ["estaciones = spark.read.csv(\"estaciones.csv\", header=True)"]
+  - ["dia = viajes.filter(F.col(\"fecha\") == \"2026-05-01\")"]
+  - ["filas = viajes.collect()", "Trae todos los datos a una sola máquina y la llena. Se trabaja con el DataFrame."]
+  - ["res = (dia.join(F.broadcast(estaciones), \"estacion_id\")"]
+  - ["          .groupBy(\"barrio\").count())"]
+  - ["res.repartition(5000).write.parquet(\"res/\")", "Crea 5.000 ficheros diminutos. Con unos pocos barrios basta uno."]
+  - ["# si se repite, falla porque la carpeta existe", "Se escribe con mode(\"overwrite\") en la partición del día, para poder relanzarlo."]

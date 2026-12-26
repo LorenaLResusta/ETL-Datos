@@ -99,6 +99,9 @@ with psycopg.connect(dsn) as con:                     # al salir sin error hace 
 
 Con pandas, `df.to_sql("tabla", motor, schema="almacen", if_exists="append", index=False, method="multi", chunksize=5000)` crea y llena tablas en una línea; es cómodo para prototipos, pero no hace *upsert* y es más lento que la carga masiva del apartado 7.
 
+> [!TIP]
+> **Lánzalo dos veces.** Ejecuta tu carga dos veces seguidas y cuenta las filas. Si se han duplicado, aún no está lista.
+
 {{< practicas "3.2" >}}
 
 ## 3. OLTP y OLAP
@@ -284,3 +287,6 @@ Técnicas para cargas grandes:
   answer: 1
   explain: "COPY envía los datos en bloque; sin índices durante la carga va aún más rápido."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud03-cargar-sql/ud03-juego/): quiz, parejas y caza de errores.

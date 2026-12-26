@@ -47,6 +47,9 @@ print(f"{time.perf_counter() - t0:.2f} s")
 
 Medir con tiempos de reloj (`perf_counter`), con el mismo volumen de datos, varias veces y anotando el número de núcleos es la base de cualquier mejora.
 
+> [!TIP]
+> **Mide antes de paralelizar.** Muchas veces el problema es una consulta sin índice. Arreglarla sale mejor que repartirla entre diez máquinas.
+
 ## 2. Arquitecturas para datos masivos: SMP, MPP y distribuidas
 
 | Arquitectura | Cómo es | Ejemplos | Límite |
@@ -319,3 +322,6 @@ Con Airflow o Dagster el código cambia, pero las ideas son las mismas: tareas p
   answer: 1
   explain: "Una carga idempotente produce el mismo resultado aunque se ejecute varias veces."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud07-masivos-y-automatizacion/ud07-juego/): quiz, parejas y caza de errores.
