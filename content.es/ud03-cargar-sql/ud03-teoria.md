@@ -117,6 +117,8 @@ Con pandas, `df.to_sql("tabla", motor, schema="almacen", if_exists="append", ind
 
 El **modelo de datos de destino se decide según el objetivo de uso**: si el destino es una tabla para entrenar un modelo, lo mejor suele ser una tabla ancha con una fila por ejemplo y una columna por variable; si es un almacén para muchos análisis, un esquema en estrella.
 
+{{< ilustra id="ud07-oltp-olap" alt="OLTP: muchas operaciones pequeñas, como vender una entrada, tocan pocas filas enteras. OLAP: pocas preguntas grandes, como la recaudación por mes, recorren una columna de millones de filas." pie="Uno toca una fila; el otro recorre una columna entera." >}}
+
 {{< practicas "3.3" >}}
 
 ## 4. El esquema en estrella
@@ -158,6 +160,8 @@ pasos:
     resaltar: [h, deo, df, dt]
 {{< /animacion >}}
 
+{{< ilustra id="ud03-estrella" alt="Esquema en estrella. En el centro, la tabla de hechos viajes, con números y claves. Alrededor, las dimensiones que los describen: fecha, estación, usuario y bici." pie="En el centro, lo que se mide; alrededor, por qué se agrupa." >}}
+
 Decisiones de diseño:
 
 - **Granularidad**: qué representa una fila de hechos. Un viaje (máximo detalle) o viajes por estación y hora (agregado, mucho más pequeño). Se decide primero y no se mezcla.
@@ -192,6 +196,8 @@ Otras formas de combinar consulta y carga:
 | `INSERT … SELECT …` | añade el resultado a una tabla existente |
 | `CREATE VIEW` | guarda la consulta; se recalcula cada vez que se lee |
 | `CREATE MATERIALIZED VIEW` + `REFRESH` | guarda el resultado; se recalcula cuando se pide (ideal para agregados del almacén) |
+
+{{< ilustra id="ud03-etl-elt" alt="ETL transforma antes de cargar, fuera de la base. ELT carga los datos tal cual en una zona de paso y los transforma dentro, con SQL." pie="Cambia el orden de la T: fuera o dentro de la base." >}}
 
 {{< practicas "3.5" >}}
 

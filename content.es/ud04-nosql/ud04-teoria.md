@@ -157,6 +157,8 @@ Etapas más usadas:
 
 Las consultas funcionan igual en local o en un servicio en la nube como MongoDB Atlas, que además ofrece una interfaz gráfica para construir canalizaciones.
 
+{{< ilustra id="ud04-agregacion" alt="Canalización de MongoDB en cuatro etapas. De 1000 viajes, match deja 300 de marzo, group los junta en 8 estaciones, sort los ordena y limit se queda con 3." pie="Filtrar primero: las etapas siguientes trabajan con menos." >}}
+
 {{< practicas "4.4" >}}
 
 ## 5. Definir estructuras
@@ -187,6 +189,8 @@ Un **{{< g "indice" "índice" >}}** es imprescindible para que las consultas y l
 ```python
 db.create_collection("lecturas", timeseries={"timeField": "ts", "metaField": "estacion", "granularity": "hours"})
 ```
+
+{{< ilustra id="embebido-referenciado" alt="Embebido: el documento del alumno contiene dentro sus direcciones; se lee todo de una vez. Referenciado: el documento del alumno guarda solo el identificador del módulo, que es otro documento compartido por muchos alumnos." pie="Embebido si se lee junto y es solo suyo; referenciado si lo comparten muchos." >}}
 
 {{< practicas "4.5" >}}
 

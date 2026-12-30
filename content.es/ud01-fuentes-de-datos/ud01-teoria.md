@@ -115,6 +115,8 @@ El currículo pide clasificarlas de tres maneras.
 
 **Según su formalidad:** las fuentes **formales** son las que la organización genera con un proceso controlado (sus bases de datos, sus sensores); las **no formales** son las que produce la gente sin un formato pensado para procesarse: audios, imágenes o textos de redes sociales. Las no formales son las más ricas y las más difíciles: hay que transcribir, reconocer y limpiar antes de poder usarlas.
 
+{{< ilustra id="ud01-tipos-datos" alt="Tres tipos de datos. Estructurados: una tabla con columnas fijas. Semiestructurados: JSON o XML, con etiquetas y campos que pueden faltar. No estructurados: fotos, audio y texto libre." pie="De la tabla fija al texto libre: cada vez cuesta más extraer." >}}
+
 > [!NOTE]
 > Se calcula que la mayor parte de los datos que generan las organizaciones (las estimaciones habituales hablan del 80 % o más) son no estructurados. Por eso el procesamiento de texto, imagen y audio es tan importante en IA.
 

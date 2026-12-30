@@ -86,6 +86,8 @@ g.add((e, BT.capacidad, Literal(25, datatype=XSD.integer)))
 print(g.serialize(format="turtle"))
 ```
 
+{{< ilustra id="ud06-tripleta" alt="RDF cuenta el mundo en frases de tres partes, sujeto, predicado y objeto: Puerto está en Alicante; Puerto tiene 20 anclajes; Alicante es una ciudad. Unidas forman un grafo." pie="Cada flecha es una frase; juntas forman un grafo." >}}
+
 {{< practicas "6.2" >}}
 
 ## 3. Vocabularios, ontologías y metadatos
@@ -292,6 +294,8 @@ pasos:
 Ese patrón tiene nombre: **{{< g "edge" "procesamiento en el borde" >}}** (*edge computing*). Filtrar, validar y agregar en una pasarela junto a los sensores, en lugar de en el centro de datos, reduce el tráfico, los costes de almacenamiento y el tiempo de respuesta, y sigue funcionando si se corta la conexión con la nube.
 
 Seguridad mínima de un intermediario MQTT real: usuarios con contraseña (`allow_anonymous false`), **TLS** en el puerto 8883 y listas de control de acceso por tema (un sensor solo puede publicar en su tema). El `mosquitto.conf` del aula es anónimo y solo escucha en tu equipo: no lo copies a un servidor.
+
+{{< ilustra id="ud06-borde" alt="MQTT con filtro en el borde. El sensor mide cada segundo; la pasarela, junto al sensor, solo manda lo que cambia; el broker lo reparte a quien esté suscrito: la base de datos y el panel." pie="El borde filtra; el broker reparte a quien se ha suscrito." >}}
 
 {{< practicas "6.8" >}}
 
