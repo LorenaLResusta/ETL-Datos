@@ -61,6 +61,8 @@ En esta unidad usarás, además de los ficheros de [BiciTuria](/guia/proyecto/),
 
 Un CSV es texto con un registro por línea y los campos separados por un carácter. Lo difícil son las variantes, a las que el módulo `csv` llama **dialectos**: separador (`,` o `;`), carácter de comillas, escape, fin de línea (`\n` o `\r\n`) y, aunque no forme parte del formato, el **separador decimal** y el formato de fecha.
 
+{{< ilustra id="ud05-csv" alt="Una línea CSV con una coma dentro de un campo. Sin comillas se parte en cuatro columnas en lugar de tres. Con comillas, el lector sabe que es un solo campo." pie="Las comillas protegen la coma que va dentro del dato." >}}
+
 La liquidación del banco es un buen ejemplo de CSV hostil: Windows-1252, punto y coma, coma decimal, fechas `dd/mm/aaaa`, tres líneas de cabecera antes de los nombres de columna y una línea final de total.
 
 Con el módulo estándar `csv`, registro a registro y sin cargar nada en memoria:
@@ -238,6 +240,8 @@ with open("datos/bruto/ocupacion.jsonl", encoding="utf-8") as f:
             vacias += 1
 # o, de golpe: pd.read_json(ruta, lines=True)
 ```
+
+{{< ilustra id="ud02-jsonl" alt="Un fichero JSON con una lista hay que leerlo entero para entenderlo. En JSON Lines cada línea es un objeto completo: se puede leer de una en una y añadir al final." pie="En JSON Lines cada línea vale por sí sola." >}}
 
 {{< practicas "5.5" >}}
 

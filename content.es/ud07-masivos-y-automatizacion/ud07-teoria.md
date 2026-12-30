@@ -77,6 +77,8 @@ Mover datos por la red es lo más caro de un proceso masivo. Por eso los sistema
 - **Localidad**: en Hadoop y Spark sobre HDFS, el planificador intenta ejecutar cada tarea en la máquina que ya tiene ese bloque de datos.
 - **Procesar en el borde**: lo que viste con los sensores en la [UD06](/ud06-semantica-iot/).
 
+{{< ilustra id="ud07-mapreduce" alt="Contar viajes por estación en tres máquinas. Cada una cuenta su trozo. Luego se juntan los parciales de cada estación y se suman: P 6 y N 5. Solo viajan los recuentos, no los datos." pie="Cada máquina cuenta lo suyo; por la red solo van los recuentos." >}}
+
 {{< animacion titulo="Traer los datos o llevar el cálculo" alto="280" >}}
 nodos:
   - {id: n1, x: 90, y: 60, t: "Nodo 1", sub: "enero-abril", forma: cilindro, w: 110, h: 60, c: 1}
@@ -254,6 +256,8 @@ Un proceso ETL de verdad se ejecuta solo, cada noche, y alguien tiene que entera
 - **Parámetros** en vez de fechas fijas: el flujo recibe la fecha que procesa, lo que permite **rellenar** días pasados (*backfill*).
 - **Registro y alertas**: cada ejecución deja constancia de qué hizo, cuántas filas, cuánto tardó y cómo acabó; si falla, avisa.
 - **Configuración y secretos** fuera del código, en variables de entorno o un gestor de secretos.
+
+{{< ilustra id="ud07-dag" alt="Flujo automático de cada noche como un grafo. Extraer viajes y extraer el tiempo van a la vez, luego se transforma, se valida y se carga. Si validar falla, no se carga y se avisa." pie="Cada tarea espera a las de su izquierda. Si validar falla, no se carga." >}}
 
 Para programarlo hay varias opciones, de menos a más:
 

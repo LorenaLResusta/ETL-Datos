@@ -184,6 +184,8 @@ ORDER BY viajes DESC;
 
 ## 5. Operaciones complejas de transformación
 
+{{< ilustra id="group-by" alt="Siete alumnos de los grupos 1DAM, 1DAW y sin grupo se reparten en tres montones según cod_grupo. COUNT cuenta cada montón y el resultado tiene una fila por grupo: 1DAM 3, 1DAW 2 y nulo 2." pie="Primero se hacen los montones y después se cuenta cada uno. Los nulos forman su propio montón." >}}
+
 ### Cruce de datos
 
 Un **{{< g "join" "JOIN" >}}** combina filas de varias tablas:
@@ -308,6 +310,8 @@ Y tres buenas prácticas para cualquier extracción:
 
 > [!WARNING]
 > **Error típico:** guardar la marca antes de terminar la carga. Si falla a mitad, esos datos no se volverán a leer nunca. Primero carga, después marca.
+
+{{< ilustra id="ud02-incremental" alt="Extracción incremental. La carga completa copia todas las filas cada noche. La incremental recuerda la última marca, las 02:00 de ayer, y trae solo las filas posteriores." pie="Se guarda por dónde se iba y se trae solo lo nuevo." >}}
 
 {{< practicas "2.7" >}}
 
